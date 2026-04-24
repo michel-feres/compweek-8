@@ -1,0 +1,8 @@
+{
+    "compilerOptions": {
+        "module": "nodenext"
+    },
+    "exclude": [
+        "node_modules"
+    ]
+}
